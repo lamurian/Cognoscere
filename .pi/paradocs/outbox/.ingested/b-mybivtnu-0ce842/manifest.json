@@ -1,0 +1,21 @@
+{
+  "batchId": "b-mybivtnu-0ce842",
+  "createdAt": "2026-12-31T12:10:55.339Z",
+  "notes": [
+    {
+      "file": "notes/critical-thinking-and-epistemic-independence-llm-versus-human-measurement.md",
+      "mode": "create",
+      "targetPath": "Resources/critical-thinking-and-epistemic-independence-llm-versus-human-measurement.md",
+      "baseHash": null,
+      "title": "Critical Thinking and Epistemic Independence: LLM versus Human Measurement",
+      "tags": [
+        "critical-thinking",
+        "llm",
+        "evaluation",
+        "benchmarks",
+        "cognitive-bias",
+        "metacognition"
+      ]
+    }
+  ]
+}

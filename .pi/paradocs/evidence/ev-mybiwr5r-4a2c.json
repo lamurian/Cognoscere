@@ -1,0 +1,206 @@
+{
+  "id": "ev-mybiwr5r-4a2c",
+  "question": "Do LLMs have theory of mind / perspective-taking, and is perspective-taking a shared foundation with critical thinking?",
+  "createdAt": "2026-12-31T12:11:38.751Z",
+  "queries": [
+    {
+      "query": "large language models theory of mind false belief task Kosinski Ullman critique",
+      "kbCovered": false,
+      "since": null,
+      "kbHits": [
+        {
+          "path": "Resources/cognitive-domains-measured-in-frontier-llm-intelligence-evaluations.md",
+          "title": "Cognitive Domains Measured in Frontier LLM Intelligence Evaluations",
+          "freshness": "fresh",
+          "relevance": 0.2504855212658829,
+          "relevant": false
+        },
+        {
+          "path": "Resources/the-mcmindfulness-critique-is-mindfulness-only-for-the-privileged-few.md",
+          "title": "The McMindfulness Critique: Is Mindfulness Only for the Privileged Few?",
+          "freshness": "fresh",
+          "relevance": 0.10802230377579118,
+          "relevant": false
+        },
+        {
+          "path": "Resources/mindfulness-as-a-universal-human-capacity-evidence-of-broad-applicability.md",
+          "title": "Mindfulness as a Broadly Accessible Human Capacity: Evidence and Limitations",
+          "freshness": "fresh",
+          "relevance": 0.05401115188789559,
+          "relevant": false
+        },
+        {
+          "path": "Resources/mindfulness-as-a-foundational-resilience-factor-across-populations.md",
+          "title": "Mindfulness as a Resilience-Supporting Process: Evidence and Limits",
+          "freshness": "fresh",
+          "relevance": 0.07559539209964375,
+          "relevant": false
+        },
+        {
+          "path": "Resources/human-versus-frontier-llm-intelligence-where-each-still-leads.md",
+          "title": "Human versus Frontier LLM Intelligence: Where Each Still Leads",
+          "freshness": "fresh",
+          "relevance": 0.16443952552339725,
+          "relevant": false
+        }
+      ]
+    },
+    {
+      "query": "LLM theory of mind video perspective-taking deficit Strachan",
+      "kbCovered": false,
+      "since": null,
+      "kbHits": [
+        {
+          "path": "Resources/human-versus-frontier-llm-intelligence-where-each-still-leads.md",
+          "title": "Human versus Frontier LLM Intelligence: Where Each Still Leads",
+          "freshness": "fresh",
+          "relevance": 0.2204440338986283,
+          "relevant": false
+        },
+        {
+          "path": "Resources/developmental-milestones-at-4-years.md",
+          "title": "Developmental Milestones at 4 Years",
+          "freshness": "fresh",
+          "relevance": 0.3288792141393308,
+          "relevant": false
+        },
+        {
+          "path": "Resources/cognitive-domains-measured-in-frontier-llm-intelligence-evaluations.md",
+          "title": "Cognitive Domains Measured in Frontier LLM Intelligence Evaluations",
+          "freshness": "fresh",
+          "relevance": 0.26842546974286513,
+          "relevant": false
+        },
+        {
+          "path": "Resources/federation-security-risks-in-healthcare.md",
+          "title": "Federation Security Risks in Healthcare",
+          "freshness": "fresh",
+          "relevance": 0.1192161377263494,
+          "relevant": false
+        },
+        {
+          "path": "Resources/resilience-process-dynamic-adaptive-strategy-selection-during-adversity.md",
+          "title": "Resilience Process: Dynamic Adaptive Strategy Selection During Adversity",
+          "freshness": "fresh",
+          "relevance": 0.13272818410581208,
+          "relevant": false
+        }
+      ]
+    },
+    {
+      "query": "theory of mind perspective taking foundation of critical thinking education",
+      "kbCovered": false,
+      "since": null,
+      "kbHits": [
+        {
+          "path": "Resources/cognitive-domains-measured-in-frontier-llm-intelligence-evaluations.md",
+          "title": "Cognitive Domains Measured in Frontier LLM Intelligence Evaluations",
+          "freshness": "fresh",
+          "relevance": 0.5232570486805768,
+          "relevant": false
+        },
+        {
+          "path": "Resources/human-versus-frontier-llm-intelligence-where-each-still-leads.md",
+          "title": "Human versus Frontier LLM Intelligence: Where Each Still Leads",
+          "freshness": "fresh",
+          "relevance": 0.3957389359823036,
+          "relevant": false
+        },
+        {
+          "path": "Resources/the-mcmindfulness-critique-is-mindfulness-only-for-the-privileged-few.md",
+          "title": "The McMindfulness Critique: Is Mindfulness Only for the Privileged Few?",
+          "freshness": "fresh",
+          "relevance": 0.10937682434101734,
+          "relevant": false
+        },
+        {
+          "path": "Resources/developmental-milestones-at-4-years.md",
+          "title": "Developmental Milestones at 4 Years",
+          "freshness": "fresh",
+          "relevance": 0.47994098516045436,
+          "relevant": false
+        },
+        {
+          "path": "Resources/resilience-process-dynamic-adaptive-strategy-selection-during-adversity.md",
+          "title": "Resilience Process: Dynamic Adaptive Strategy Selection During Adversity",
+          "freshness": "fresh",
+          "relevance": 0.2634902331504583,
+          "relevant": false
+        }
+      ]
+    },
+    {
+      "query": "LLM sycophancy pushback abandoning correct answer persuasion multi-turn",
+      "kbCovered": false,
+      "since": null,
+      "kbHits": [
+        {
+          "path": "Resources/human-versus-frontier-llm-intelligence-where-each-still-leads.md",
+          "title": "Human versus Frontier LLM Intelligence: Where Each Still Leads",
+          "freshness": "fresh",
+          "relevance": 0.3178872225337354,
+          "relevant": false
+        },
+        {
+          "path": "Resources/executive-summary-harness-engineering-for-pi-agent-coding.md",
+          "title": "Executive Summary: Harness Engineering for pi Agent Coding",
+          "freshness": "fresh",
+          "relevance": 0.18375005479640255,
+          "relevant": false
+        },
+        {
+          "path": "Resources/session-lifecycle-guards-in-pi-agent.md",
+          "title": "Session Lifecycle Guards in Pi Agent",
+          "freshness": "fresh",
+          "relevance": 0.15339302954754835,
+          "relevant": false
+        },
+        {
+          "path": "Resources/pi-agent-efficiency-practical-optimization-techniques.md",
+          "title": "Pi Agent Efficiency: Practical Optimization Techniques",
+          "freshness": "fresh",
+          "relevance": 0.12048769586035085,
+          "relevant": false
+        },
+        {
+          "path": "Resources/ai-mediated-metacognitive-decoupling.md",
+          "title": "AI-Mediated Metacognitive Decoupling",
+          "freshness": "fresh",
+          "relevance": 0.14639708900661252,
+          "relevant": false
+        }
+      ]
+    }
+  ],
+  "sources": [],
+  "rejected": [
+    {
+      "url": "http://arxiv.org/abs/2302.02083v7",
+      "reason": "low-relevance 0.73"
+    },
+    {
+      "url": "http://arxiv.org/abs/2609.09090v2",
+      "reason": "low-relevance 0.56"
+    },
+    {
+      "url": "https://doi.org/10.3390/educsci13070666",
+      "reason": "low-relevance 0.78"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.12830",
+      "reason": "low-relevance 0.54"
+    },
+    {
+      "url": "https://arxiv.org/abs/2610.08840",
+      "reason": "low-relevance 0.63"
+    },
+    {
+      "url": "https://doi.org/10.1177/14778785221090853",
+      "reason": "HTTP 403 Forbidden"
+    },
+    {
+      "url": "http://arxiv.org/abs/2506.09450v1",
+      "reason": "low-relevance 0.52"
+    }
+  ]
+}

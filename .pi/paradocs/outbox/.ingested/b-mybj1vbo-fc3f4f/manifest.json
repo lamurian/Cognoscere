@@ -1,0 +1,73 @@
+{
+  "batchId": "b-mybj1vbo-fc3f4f",
+  "createdAt": "2026-12-31T12:15:37.432Z",
+  "notes": [
+    {
+      "file": "notes/literal-versus-functional-theory-of-mind-in-large-language-models.md",
+      "mode": "create",
+      "targetPath": "Resources/literal-versus-functional-theory-of-mind-in-large-language-models.md",
+      "baseHash": null,
+      "title": "Literal versus Functional Theory of Mind in Large Language Models",
+      "tags": [
+        "theory-of-mind",
+        "llm",
+        "evaluation",
+        "benchmarks"
+      ]
+    },
+    {
+      "file": "notes/llm-false-belief-competence-is-brittle-to-trivial-perturbations.md",
+      "mode": "create",
+      "targetPath": "Resources/llm-false-belief-competence-is-brittle-to-trivial-perturbations.md",
+      "baseHash": null,
+      "title": "LLM False-Belief Competence Is Brittle to Trivial Perturbations",
+      "tags": [
+        "theory-of-mind",
+        "llm",
+        "evaluation",
+        "benchmarks"
+      ]
+    },
+    {
+      "file": "notes/visuospatial-perspective-taking-deficits-in-multimodal-language-models.md",
+      "mode": "create",
+      "targetPath": "Resources/visuospatial-perspective-taking-deficits-in-multimodal-language-models.md",
+      "baseHash": null,
+      "title": "Visuospatial Perspective-Taking Deficits in Multimodal Language Models",
+      "tags": [
+        "theory-of-mind",
+        "llm",
+        "vision-language-model",
+        "spatial",
+        "benchmarks"
+      ]
+    },
+    {
+      "file": "notes/sycophancy-under-user-rebuttal-conflates-correction-and-capitulation.md",
+      "mode": "create",
+      "targetPath": "Resources/sycophancy-under-user-rebuttal-conflates-correction-and-capitulation.md",
+      "baseHash": null,
+      "title": "Sycophancy Under User Rebuttal Conflates Correction and Capitulation",
+      "tags": [
+        "llm",
+        "bias",
+        "cognitive-bias",
+        "trustworthiness",
+        "evaluation"
+      ]
+    },
+    {
+      "file": "notes/perspective-taking-prompting-improves-llm-theory-of-mind-scores.md",
+      "mode": "create",
+      "targetPath": "Resources/perspective-taking-prompting-improves-llm-theory-of-mind-scores.md",
+      "baseHash": null,
+      "title": "Perspective-Taking Prompting Improves LLM Theory-of-Mind Scores",
+      "tags": [
+        "theory-of-mind",
+        "llm",
+        "prompt-engineering",
+        "evaluation"
+      ]
+    }
+  ]
+}
