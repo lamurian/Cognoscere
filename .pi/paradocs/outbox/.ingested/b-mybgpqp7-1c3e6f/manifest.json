@@ -1,0 +1,37 @@
+{
+  "batchId": "b-mybgpqp7-1c3e6f",
+  "createdAt": "2026-12-31T11:10:12.332Z",
+  "notes": [
+    {
+      "file": "notes/defining-intelligence-in-frontier-llms-psychometric-versus-capability-framings.md",
+      "mode": "create",
+      "targetPath": "Resources/defining-intelligence-in-frontier-llms-psychometric-versus-capability-framings.md",
+      "baseHash": null,
+      "title": "Defining Intelligence in Frontier LLMs: Psychometric versus Capability Framings",
+      "tags": [
+        "intelligence",
+        "llm",
+        "psychometrics",
+        "cognitive-ability",
+        "definition",
+        "measurement"
+      ]
+    },
+    {
+      "file": "notes/cognitive-domains-measured-in-frontier-llm-intelligence-evaluations.md",
+      "mode": "create",
+      "targetPath": "Resources/cognitive-domains-measured-in-frontier-llm-intelligence-evaluations.md",
+      "baseHash": null,
+      "title": "Cognitive Domains Measured in Frontier LLM Intelligence Evaluations",
+      "tags": [
+        "intelligence",
+        "llm",
+        "benchmarks",
+        "evaluation",
+        "cognitive-ability",
+        "critical-thinking",
+        "metacognition"
+      ]
+    }
+  ]
+}

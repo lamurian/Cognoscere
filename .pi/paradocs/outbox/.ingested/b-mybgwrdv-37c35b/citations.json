@@ -1,0 +1,52 @@
+[
+  {
+    "bibtex": "@misc{mialon2023,\n\tauthor = {Mialon, Gr{\\' e}goire and Fourrier, Cl{\\' e}mentine and Swift, Craig and Wolf, Thomas and LeCun, Yann and Scialom, Thomas},\n\ttitle = {GAIA: a benchmark for General AI Assistants},\n\turl = {https://arxiv.org/abs/2311.12983},\n\tyear = {2023},\n\turldate = {2026-12-31}\n}",
+    "citekey": "mialon2023",
+    "published": "2023",
+    "trust_class": "preprint"
+  },
+  {
+    "bibtex": "@misc{rein2023,\n\tauthor = {Rein, David and Hou, Betty Li and Stickland, Asa Cooper and Petty, Jackson and Pang, Richard Yuanzhe and Dirani, Julien and Michael, Julian and Bowman, Samuel R.},\n\ttitle = {GPQA: A Graduate-Level Google-Proof Q&A Benchmark},\n\turl = {https://arxiv.org/abs/2311.12022},\n\tyear = {2023},\n\turldate = {2026-12-31}\n}",
+    "citekey": "rein2023",
+    "published": "2023",
+    "trust_class": "preprint"
+  },
+  {
+    "bibtex": "@misc{sharma2023,\n\tauthor = {Sharma, Mrinank and Tong, Meg and Korbak, Tomasz and Duvenaud, David and Askell, Amanda and Bowman, Samuel R. and Cheng, Newton and Durmus, Esin and Hatfield-Dodds, Zac and Johnston, Scott R. and Kravec, Shauna and Maxwell, Timothy and McCracken, Sam and Ndousse, Kamal and Rausch, Oliver and Schmatz, Nicholas and Yan, Da and Zhang, Miranda and Perez, Ethan},\n\ttitle = {Towards Understanding Sycophancy in Language Models},\n\turl = {https://arxiv.org/abs/2310.13548},\n\tyear = {2023},\n\turldate = {2026-12-31}\n}",
+    "citekey": "sharma2023",
+    "published": "2023",
+    "trust_class": "preprint"
+  },
+  {
+    "bibtex": "@misc{phan2025,\n\tauthor = {Phan, Long and Gatti, Alice and Han, Ziwen and Li, Nathaniel and Hu, Josephina and Haddadin, Faisal and Chaudhry, Arvin and Purcell, Christopher and Dong, Yuxuan and Chen, Yiyang},\n\ttitle = {Humanity's Last Exam},\n\turl = {https://arxiv.org/abs/2501.14249},\n\tyear = {2025},\n\turldate = {2026-12-31}\n}",
+    "citekey": "phan2025",
+    "published": "2025",
+    "trust_class": "preprint"
+  },
+  {
+    "bibtex": "@article{hubert2024,\n\tauthor = {Hubert, Kent F. and Awa, Kim N. and Zabelina, Darya L.},\n\tjournal = {Scientific Reports},\n\tdoi = {10.1038/s41598-024-53303-w},\n\tissn = {2045-2322},\n\tnumber = {1},\n\tyear = {2024},\n\tmonth = {feb 10},\n\tvolume = {14},\n\tpublisher = {{Springer Science and Business Media LLC}},\n\ttitle = {The current state of artificial intelligence generative language models is more creative than humans on divergent thinking tasks},\n\turl = {http://dx.doi.org/10.1038/s41598-024-53303-w},\n\tdate = {2024-02-10},\n\turldate = {2026-12-31}\n}",
+    "citekey": "hubert2024",
+    "published": "2024-02-10",
+    "trust_class": "peer-reviewed",
+    "verified_at": "2026-12-31"
+  },
+  {
+    "bibtex": "@article{strachan2024,\n\tauthor = {Strachan, James W. A. and Albergo, Dalila and Borghini, Giulia and Pansardi, Oriana and Scaliti, Eugenio and Gupta, Saurabh and Saxena, Krati and Rufo, Alessandro and Panzeri, Stefano and Manzi, Guido and Graziano, Michael S. A. and Becchio, Cristina},\n\tjournal = {Nature Human Behaviour},\n\tdoi = {10.1038/s41562-024-01882-z},\n\tissn = {2397-3374},\n\tnumber = {7},\n\tyear = {2024},\n\tmonth = {may 20},\n\tpages = {1285--1295},\n\tvolume = {8},\n\ttitle = {Testing theory of mind in large language models and humans},\n\turl = {http://dx.doi.org/10.1038/s41562-024-01882-z},\n\tdate = {2024-05-20},\n\turldate = {2026-12-31}\n}",
+    "citekey": "strachan2024",
+    "published": "2024-05-20",
+    "trust_class": "peer-reviewed",
+    "verified_at": "2026-12-31"
+  },
+  {
+    "bibtex": "@misc{chollet2025,\n\tauthor = {Chollet, Francois and Knoop, Mike and Kamradt, Gregory and Landers, Ben},\n\ttitle = {ARC-AGI-2: A New Challenge for Frontier AI Reasoning Systems},\n\turl = {https://arxiv.org/abs/2505.11855},\n\tyear = {2025},\n\turldate = {2026-12-31}\n}",
+    "citekey": "chollet2025",
+    "published": "2025",
+    "trust_class": "preprint"
+  },
+  {
+    "bibtex": "@misc{scaleai2025,\n\tauthor = {Scale AI},\n\ttitle = {Remote Labor Index: Measuring AI Automation of Remote Work},\n\turl = {https://scale.com/research/rli},\n\tyear = {2025},\n\turldate = {2026-12-31}\n}",
+    "citekey": "scaleai2025",
+    "published": "2025",
+    "trust_class": "web"
+  }
+]

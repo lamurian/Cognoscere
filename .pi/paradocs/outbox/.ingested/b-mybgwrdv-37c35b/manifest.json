@@ -1,0 +1,21 @@
+{
+  "batchId": "b-mybgwrdv-37c35b",
+  "createdAt": "2026-12-31T11:15:39.811Z",
+  "notes": [
+    {
+      "file": "notes/human-versus-frontier-llm-intelligence-where-each-still-leads.md",
+      "mode": "create",
+      "targetPath": "Resources/human-versus-frontier-llm-intelligence-where-each-still-leads.md",
+      "baseHash": null,
+      "title": "Human versus Frontier LLM Intelligence: Where Each Still Leads",
+      "tags": [
+        "intelligence",
+        "llm",
+        "benchmarks",
+        "critical-thinking",
+        "creativity",
+        "evaluation"
+      ]
+    }
+  ]
+}

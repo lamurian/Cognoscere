@@ -1,0 +1,58 @@
+[
+  {
+    "citekey": "ili2024",
+    "bibtex": "@article{ili2024,\n\tauthor = {Ili{\\' c}, David and Gignac, Gilles E.},\n\tjournal = {Intelligence},\n\tdoi = {10.1016/j.intell.2024.101858},\n\tissn = {0160-2896},\n\tyear = {2024},\n\tmonth = {9},\n\tpages = {101858},\n\tpublisher = {Elsevier BV},\n\ttitle = {Evidence of interrelated cognitive-like capabilities in large language models: Indications of artificial general intelligence or achievement?},\n\turl = {http://dx.doi.org/10.1016/j.intell.2024.101858},\n\tvolume = {106},\n\tdate = {2024-09},\n\turldate = {2026-12-31}\n}"
+  },
+  {
+    "citekey": "bubeck2023",
+    "bibtex": "@misc{bubeck2023,\n\tauthor = {Bubeck, S{\\' e}bastien and Chandrasekaran, Varun and Eldan, Ronen and Gehrke, Johannes},\n\ttitle = {Sparks of Artificial General Intelligence: Early experiments with GPT-4},\n\turl = {http://arxiv.org/abs/2303.12712},\n\tyear = {2023},\n\tnote = {Accessed: 2026-12-31},\n\turldate = {2026-12-31}\n}"
+  },
+  {
+    "citekey": "risefallg2026",
+    "bibtex": "@misc{risefallg2026,\n\tauthor = {RiseFallG, Author},\n\ttitle = {The Rise and Fall of G in AGI},\n\turl = {https://arxiv.org/abs/2604.09911},\n\tyear = {2026},\n\tnote = {Accessed: 2026-12-31},\n\turldate = {2026-12-31}\n}"
+  },
+  {
+    "citekey": "definitionofagi2024",
+    "bibtex": "@misc{definitionofagi2024,\n\tauthor = {DefinitionOfAGI, Author},\n\ttitle = {What is Meant by AGI? On the Definition of Artificial General Intelligence},\n\turl = {http://arxiv.org/abs/2404.10731},\n\tyear = {2024},\n\tnote = {Accessed: 2026-12-31},\n\turldate = {2026-12-31}\n}"
+  },
+  {
+    "citekey": "factoranalysismachine2026",
+    "bibtex": "@misc{factoranalysismachine2026,\n\tauthor = {FactorAnalysisMachine, Author},\n\ttitle = {Large-scale factor analysis shows machine intelligence is only partially interpretable},\n\turl = {https://arxiv.org/abs/2609.36515},\n\tyear = {2026},\n\tnote = {Accessed: 2026-12-31},\n\turldate = {2026-12-31}\n}"
+  },
+  {
+    "citekey": "psychometricseval2024",
+    "bibtex": "@misc{psychometricseval2024,\n\tauthor = {PsychometricsEval, Author},\n\ttitle = {Evaluating Large Language Models with Psychometrics},\n\turl = {http://arxiv.org/abs/2406.17675},\n\tyear = {2024},\n\tnote = {Accessed: 2026-12-31},\n\turldate = {2026-12-31}\n}"
+  },
+  {
+    "citekey": "generalpurposepsychometrics2025",
+    "bibtex": "@misc{generalpurposepsychometrics2025,\n\tauthor = {GeneralPurposePsychometrics, Author},\n\ttitle = {Evaluating General-Purpose AI with Psychometrics},\n\turl = {https://dl.acm.org/doi/10.1145/3769688},\n\tyear = {2025},\n\tnote = {Accessed: 2026-12-31},\n\turldate = {2026-12-31}\n}"
+  },
+  {
+    "citekey": "wasilewski2024",
+    "bibtex": "@article{wasilewski2024,\n\tauthor = {Wasilewski, Eryk and Jablonski, Mirek},\n\tdoi = {10.36227/techrxiv.171560572.29045385/v1},\n\tyear = {2024},\n\tmonth = {may 13},\n\tpublisher = {{Institute of Electrical and Electronics Engineers (IEEE)}},\n\ttitle = {Measuring the {Perceived} {IQ} of {Multimodal} {Large} {Language} {Models} {Using} {Standardized} {IQ} {Tests}},\n\turl = {http://dx.doi.org/10.36227/techrxiv.171560572.29045385/v1},\n\tdate = {2024-05-13},\n\turldate = {2026-12-31}\n}"
+  },
+  {
+    "citekey": "iqbench2025",
+    "bibtex": "@misc{iqbench2025,\n\tauthor = {IQBench, Author},\n\ttitle = {IQBench: How Smart Are Vision-Language Models? A Study with Human IQ Tests},\n\turl = {http://arxiv.org/abs/2505.12000v1},\n\tyear = {2025},\n\tnote = {Accessed: 2026-12-31},\n\turldate = {2026-12-31}\n}"
+  },
+  {
+    "citekey": "cognitivetaskstest2024",
+    "bibtex": "@misc{cognitivetaskstest2024,\n\tauthor = {CognitiveTasksTest, Author},\n\ttitle = {Integration of cognitive tasks into artificial general intelligence test for large models},\n\turl = {http://arxiv.org/abs/2402.02547v2},\n\tyear = {2024},\n\tnote = {Accessed: 2026-12-31},\n\turldate = {2026-12-31}\n}"
+  },
+  {
+    "citekey": "ohigherorder2024",
+    "bibtex": "@misc{ohigherorder2024,\n\tauthor = {O1HigherOrder, Author},\n\ttitle = {A Systematic Assessment of OpenAI o1-Preview for Higher Order Thinking in Education},\n\turl = {http://arxiv.org/abs/2410.21287v1},\n\tyear = {2024},\n\tnote = {Accessed: 2026-12-31},\n\turldate = {2026-12-31}\n}"
+  },
+  {
+    "citekey": "tomsurvey2025",
+    "bibtex": "@misc{tomsurvey2025,\n\tauthor = {ToMSurvey, Author},\n\ttitle = {A Survey of Theory of Mind in Large Language Models: Evaluations, Representations, and Safety Risks},\n\turl = {http://arxiv.org/abs/2502.06470v1},\n\tyear = {2025},\n\tnote = {Accessed: 2026-12-31},\n\turldate = {2026-12-31}\n}"
+  },
+  {
+    "citekey": "haase2025",
+    "bibtex": "@article{haase2025,\n\tauthor = {Haase, Jennifer and Hanel, Paul H.P. and Pokutta, Sebastian},\n\tjournal = {Journal of Creativity},\n\tdoi = {10.1016/j.yjoc.2025.100113},\n\tissn = {2713-3745},\n\tnumber = {3},\n\tyear = {2025},\n\tmonth = {12},\n\tpages = {100113},\n\tpublisher = {Elsevier BV},\n\ttitle = {Has the creativity of large-language models peaked?},\n\turl = {http://dx.doi.org/10.1016/j.yjoc.2025.100113},\n\tvolume = {35},\n\tdate = {2025-12},\n\turldate = {2026-12-31}\n}"
+  },
+  {
+    "citekey": "beyonddivergentcreativity2026",
+    "bibtex": "@misc{beyonddivergentcreativity2026,\n\tauthor = {BeyondDivergentCreativity, Author},\n\ttitle = {Beyond Divergent Creativity: A Human-Based Evaluation of Creativity in Large Language Models},\n\turl = {http://arxiv.org/abs/2601.20546v1},\n\tyear = {2026},\n\tnote = {Accessed: 2026-12-31},\n\turldate = {2026-12-31}\n}"
+  }
+]
